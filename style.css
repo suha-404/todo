@@ -1,0 +1,123 @@
+
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 20px;
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    max-width: 500px;
+    background-color: white;
+    padding: 30px;
+    border: 2px solid black;
+    border-radius: 12px;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Input section */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid black;
+    border-radius: 6px;
+    font-size: 16px;
+    min-width: 0;
+}
+
+button {
+    padding: 12px 16px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: black;
+}
+
+/* Task counter */
+#taskCount {
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* Task list */
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid black;
+    border-radius: 6px;
+}
+
+/* Completed task */
+.completed {
+    text-decoration: line-through;
+    color: green;
+}
+
+/* Delete button */
+.delete-button {
+    background-color: black;
+    color: white;
+    padding: 8px 12px;
+}
+
+.delete-button:hover {
+    background-color: green;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    .input-section {
+        flex-direction: column;
+    }
+
+    .input-section button {
+        width: 100%;
+    }
+}
